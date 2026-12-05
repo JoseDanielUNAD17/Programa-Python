@@ -1,0 +1,62 @@
+# Problema 1:
+# Una matriz almacena datos correspondientes a sesiones de clientes en
+# una plataforma digital, con el siguiente formato por fila:
+# [ID del Cliente, Duración de la sesión (en segundos), Número de clics]
+# Se requiere desarrollar una herramienta que permita evaluar el nivel de
+# compromiso de cada sesión.
+# Requisitos de desarrollo
+# • Datos iniciales:
+# Crear una matriz con al menos 5 sesiones.
+# • Módulos:
+# Implementar una función que calcule la clasificación de
+# compromiso de una sesión a partir de su duración y número de
+# clics.
+# • Lógica de negocio:
+# o Clasificar como “Alto” si:
+# ▪ Duración > 180 segundos y
+# 2
+# ▪ Clics > 8
+# o Clasificar como “Bajo” si:
+# ▪ Duración < 60 segundos o
+# ▪ Clics < 3
+# o Clasificar como “Medio” en cualquier otro caso.
+# • Salida:
+# Mostrar un informe que liste el ID del cliente y su clasificación
+# final de compromiso.
+
+
+Sesiones = [
+    [10, 181, 12],
+    [20, 300, 2],
+    [30, 110, 5],
+    [40, 250, 9],
+    [50, 50, 10]
+]
+
+
+print("======================================")
+print("  INFORME DE COMPROMISO DE CLIENTES")
+print("======================================")
+
+
+for i in Sesiones:
+
+  
+    id_Cliente = i[0]
+    Duracion = i[1]
+    Clics = i[2]
+
+   
+    if Duracion > 180 and Clics > 8:
+        Clasificacion = "Alto"
+
+    elif Duracion < 60 or Clics < 3:
+        Clasificacion = "Bajo"
+
+    else:
+        Clasificacion = "Medio"
+
+ 
+
+    print("Cliente:", id_Cliente, "| Clasificacion:", Clasificacion)
+    print("======================================")
